@@ -10,6 +10,15 @@ var f = new Firebase('https://dazzling-heat-2465.firebaseio.com/web/data/sites/'
 
 f.set( canvasData );
 
+/// or 
+
+f.on("value", function(data) {
+populateCanvas(data.val());
+}, function(err) {
+console.log('Read failure' + err);
+})
+
+
 
 ######Proposed Firebase Data Structure
     var data = {
