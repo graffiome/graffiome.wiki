@@ -1,6 +1,6 @@
 Firebase <3
 
-'''javascript var data = {
+'''var data = {
 
 	sites: {
 
