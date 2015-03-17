@@ -1,21 +1,19 @@
-Firebase <3
+``Firebase <3
 
-<code>
 
-    var data = {
+`var data = {`
 
-	sites: {
+	`sites: {`
 
-    hashedUrl1: {
-      hashedUser1 : serializedCanvasData,
-      hashedUser2 : serializedCanvasData,
-      hashedUser3 : serializedCanvasData
-    },
+    `hashedUrl1: {`
+      `hashedUser1 : serializedCanvasData,`
+      `hashedUser2 : serializedCanvasData,`
+      `hashedUser3 : serializedCanvasData`
+    `},`
 
-    hashedUrl2: {
-      hashedUser2 : serializedCanvasData
-    }
+    `hashedUrl2: {`
+      `hashedUser2 : serializedCanvasData`
+    `}`
     
-  }
-    };
-</code>
+  `}`
+    `};`
