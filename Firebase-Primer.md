@@ -1,8 +1,8 @@
 
-
+######Proposed Firebase Data Structure
     var data = {
 
-	    sites: {
+      sites: {
 
         hashedUrl1: {
           hashedUser1 : serializedCanvasData,
@@ -13,6 +13,5 @@
         hashedUrl2: {
           hashedUser2 : serializedCanvasData
         }
-    
-       }
+      }
     };
