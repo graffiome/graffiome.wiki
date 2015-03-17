@@ -1,7 +1,7 @@
 Firebase <3
 
 <code>
-var data = {
+    var data = {
 
 	sites: {
 
@@ -16,5 +16,5 @@ var data = {
     }
     
   }
-};
+    };
 </code>
