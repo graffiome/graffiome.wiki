@@ -5,8 +5,8 @@
 var currentTab = tabUrlHashFn()
 var user = userIDFn()
 
-var f = new Firebase('https://dazzling-heat-2465.firebaseio.com/web/data/sites/'
- + currentTab + '/' + user);
+var f = new Firebase('https://dazzling-heat-2465.firebaseio.com/web/data/sites/' 
+      + currentTab + '/' + user);
 f.set( canvasDate );
 
 
