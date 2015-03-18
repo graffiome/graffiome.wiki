@@ -6,7 +6,7 @@
 
 * Use `.css({style-name:''})` to delete a style off an element in Jquery
 
-* document.getElementsByClassName() returns an array.
+* document.getElementsByClassName() returns an array even if there is only one element
 
 #####Firebase
 
