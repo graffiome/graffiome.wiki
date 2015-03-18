@@ -1,0 +1,1 @@
+* Jquery selectors don't like semi-colons. Escape them using `\\` like this `$('.simplelogin\\:6');`
