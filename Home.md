@@ -1,10 +1,6 @@
 ## Heading ##
 
-Graffiome
-
-## Sub-Heading ##
-
-A lighthearted Chrome Extension to personalize the web
+Graffiome: A lighthearted Chrome Extension to personalize the web
 
 ## Summary ##
 
