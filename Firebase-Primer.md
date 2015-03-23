@@ -12,9 +12,9 @@ var callback = function( error, authData) {
 
 ref.authFunction( {username: password}, callback);
 
-The database "schema" is implemented on the fly through the subdirectories of the Firebase link.  For example, to put data in the database, we simply
+The database "schema" is implemented on the fly through the subdirectories of the Firebase link, very similar to:   
 
-var ref = new Firebase('a_firebase_link_here.com/schema/table');
-ref.child(key).set(value);  //// to set, 
-ref.on('value', data)      /// to get.  
-//  Note this returns more than is typically useful and more sorting typically follows
+var ref = new Firebase('a_firebase_link_here.com/schema/table');   
+ref.child(key).set(value);  //// to set,     
+ref.on('value', data)      /// to get.      
+//  Note this returns more than is typically useful and more sorting typically follows    
