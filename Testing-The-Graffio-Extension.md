@@ -2,7 +2,13 @@
 
 #####The Basics
 
-Since the canvas content-script manipulates the DOM and uses the Chrome API, we must stub the chrome object called ```chrome```. To do this, we will use the library ```sinon-chrome```, which requires the library ```phantomhs```.
+Since the canvas content-script manipulates the DOM and uses the Chrome API, we must stub the chrome object called ```chrome```. To do this, we will use the library ```sinon-chrome```, which requires the library ```phantomjs```.
+
+#####Required Testing Libraries
+- mocha
+- chai
+- phantomjs
+- chrome-sinon
 
 #####Phantomjs
 
