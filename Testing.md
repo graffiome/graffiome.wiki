@@ -1,6 +1,7 @@
-######Testing Canvas Script
+#####Testing Canvas Script
 
-#######Phantomjs
+######Phantomjs
 
 Install phantomjs as a global package:
+
 '''npm install -g phantomjs'''
