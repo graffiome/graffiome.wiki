@@ -12,8 +12,9 @@
 
 #####Angular
 
-#####Chrome
 * The popup itself is an Angular app!  It should be treated like a full fledged angular app for development purposes, but lives within the popup box that appears when the extension is clicked.
+
+#####Chrome
 
 * Beware of callbacks, lots of the functionality that exists for chrome extensions is asynchronous.
 
