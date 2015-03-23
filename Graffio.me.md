@@ -8,7 +8,7 @@ The web is mostly written by The Man.  Well, now you can stick it to The Man wit
 
 ## How-To ##
 
-Go to the Chrome Web Store and search for graffiome.  Download the extension and enable from your Chrome Browser.  Hit the spraypaint icon to the right of the URL bar.  Create a login and password for yourself and deface away.
+Point your browser to graffio.me and click the link to "Get It Now" (or go directly to the Chrome Web Store https://chrome.google.com/webstore/detail/graffiome/jamdablhdidngipicmklfejomblfdkcf).  Download the extension and enable from your Chrome Browser.  Hit the spraypaint icon to the right of the URL bar.  Create a login and password for yourself and deface away.
 
 Choose to mark up the web in any of three colors.  And, as a special feature, click on the box "nyan" to drop a rainbow cat on a location of your choice.
 
