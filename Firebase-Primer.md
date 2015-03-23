@@ -1,4 +1,6 @@
 
+Firebase is a cloud-based server/database provider.  Among other things, Firebase provides realtime database synchronization, thereby allowing multiple users to view and update web canvases on the same site simultaneously.
+
 The Firebase Integration was relatively easy.  Firebase functions as a combined server / ORM / database for us.  This greatly simplified the use in code.  Connection and authentication are handled by fairly simple function calls, ie very similar to this:
 
     var ref = new Firebase('a_firebase_link_here.com');   
