@@ -9,6 +9,7 @@ var callback = function( error, authData) {
        // send auth token to browser
     }
 }
+
 ref.authFunction( {username: password}, callback);
 
 The database "schema" is implemented on the fly through the subdirectories of the Firebase link.  For example, to put data in the database, we simply
