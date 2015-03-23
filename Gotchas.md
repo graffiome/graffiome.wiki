@@ -19,3 +19,5 @@
 * Beware of callbacks, lots of the functionality that exists for chrome extensions is asynchronous.
 
 #####Testing
+
+* For phantomjs, inject page dependencies in the beforeeach.js script and inject phantom dependencies in the run.js script.
