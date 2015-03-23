@@ -1,4 +1,4 @@
-###The Canvas Content Script
+###Testing the Canvas Content Script
 
 ####Requirements
 - mocha
