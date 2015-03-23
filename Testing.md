@@ -2,6 +2,4 @@
 
 ######Phantomjs
 
-Install phantomjs as a global package:
-
-'''npm install -g phantomjs'''
+Install phantomjs as a global package: ```npm install -g phantomjs```
