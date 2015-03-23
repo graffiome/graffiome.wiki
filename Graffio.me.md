@@ -1,4 +1,4 @@
-Graffiome: A lighthearted Chrome Extension to personalize the web
+A lighthearted Chrome Extension to personalize the web
 
 ## Summary ##
 
