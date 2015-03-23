@@ -3,16 +3,16 @@ The Firebase Integration was relatively easy.  Firebase functions as a combined 
 
 var ref = new Firebase('a_firebase_link_here.com');   
 var callback = function( error, authData) {     
-    if (error) {     
-        // handle error    
-    } else {     
-       // send auth token to browser
-    }
-}
+    if (error) {       
+        // handle error       
+    } else {        
+       // send auth token to browser   
+    }   
+}    
 
 ref.authFunction( {username: password}, callback);
 
-The database "schema" is implemented on the fly through the subdirectories of the Firebase link, very similar to:   
+The database "schema" is implemented on the fly through the subdirectories of the Firebase link, like:
 
 var ref = new Firebase('a_firebase_link_here.com/schema/table');   
 ref.child(key).set(value);  //// to set,     
