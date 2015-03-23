@@ -18,5 +18,5 @@ If the command phantomjs is not found, then find the phantomjs binary and create
 
     sudo ln -s path/to/phantomjs /usr/local/bin/
 
-#####Running Tests
+######Running Tests
 Create a run.js file and then run it using ```phantomjs run.js```
