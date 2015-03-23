@@ -1,38 +1,19 @@
 
+The Firebase Integration was relatively easy.  Firebase functions as a combined server / ORM / database for us.  This greatly simplified the use in code.  Connection and authentication are handled by fairly simple function calls, ie very similar to this:
 
-###### proposed Firebase integration
+var ref = new Firebase('a_firebase_link_here.com');
+var callback = function( error, authData) {
+    if (error) {
+        // handle error
+    } else {
+       // send auth token to browser
+    }
+}
+ref.authFunction( {username: password}, callback);
 
-var currentTab = tabUrlHashFn()
+The database "schema" is implemented on the fly through the subdirectories of the Firebase link.  For example, to put data in the database, we simply
 
-var user = userIDFn()
-
-var f = new Firebase('https://dazzling-heat-2465.firebaseio.com/web/data/sites/' + currentTab + '/' + user);
-
-f.set( canvasData );
-
-/// or 
-
-f.on("value", function(data) {
-populateCanvas(data.val());
-}, function(err) {
-console.log('Read failure' + err);
-})
-
-
-
-######Proposed Firebase Data Structure
-    var data = {
-
-      sites: {
-
-        hashedUrl1: {
-          auth.uid : serializedCanvasData,
-          auth.uid : serializedCanvasData,
-          auth.uid : serializedCanvasData
-        },
-
-        hashedUrl2: {
-          auth.uid : serializedCanvasData
-        }
-      }
-    };
+var ref = new Firebase('a_firebase_link_here.com/schema/table');
+ref.child(key).set(value);  //// to set, 
+ref.on('value', data)      /// to get.  
+//  Note this returns more than is typically useful and more sorting typically follows
