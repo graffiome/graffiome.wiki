@@ -23,3 +23,5 @@
 #####Testing
 
 * For phantomjs, inject page dependencies in the beforeeach.js script and inject phantom dependencies in the run.js script.
+
+* You cannot write tests inside the callback on ```page.evaluate``` since ```page.evaluate``` runs functions in a mock browser environment.
