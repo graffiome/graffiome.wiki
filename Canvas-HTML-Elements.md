@@ -1,9 +1,9 @@
 
 The vector of the graffiti functionality were HTML5 canvas elements.  Basic info regarding canvas elements can be found at:
 
-https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
-http://diveintohtml5.info/canvas.html
-http://en.wikipedia.org/wiki/Canvas_element
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API    
+http://diveintohtml5.info/canvas.html    
+http://en.wikipedia.org/wiki/Canvas_element    
 
 For our purpose, the key functionality that the canvas element provides is serialization.
 
