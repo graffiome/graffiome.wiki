@@ -24,3 +24,5 @@ Create a run.js file and then run it using ```phantomjs run.js```
 ######run.js
 
 ######beforeeach.js
+
+######canvas.test.js
