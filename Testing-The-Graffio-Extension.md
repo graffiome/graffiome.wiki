@@ -21,6 +21,6 @@ If the command phantomjs is not found, then find the phantomjs binary and create
 ######Running Tests
 Create a run.js file and then run it using ```phantomjs run.js```
 
-######run.js
+######Test Script: run.js
 
-######beforeeach.js
+######Test Script: beforeeach.js
