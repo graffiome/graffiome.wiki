@@ -7,7 +7,7 @@ One important point is that the development work for the extension can be applie
 
 1. Background - if the extension has processing to do that is not immediately rendered to the page or is is part of the url bar or other content in the browser app but outside the page content.
 
-2. Popup - These are popups or other html elements and scripts to implement the extensions UI outside of the browser window.  A typical use case for this is a login/authentication popup and in fact Graffiome does exactly that.
+2. Popup - These are popups or other html elements and scripts to implement the extensions UI outside of the browser window.  A typical use case for this is a login/authentication popup and in fact graffiome does exactly that.
 
 3. Content scripts - As the name implies, these are scripts that directly manipulate the content window of the browser.  The web graffiti functionality of graffiome is implemented through a content script.
 
